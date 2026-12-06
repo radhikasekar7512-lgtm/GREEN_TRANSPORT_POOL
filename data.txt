@@ -1,0 +1,20 @@
+GREEN TRANSPORT POOL
+
+Green Transport Pool is a web-based platform designed to promote
+carpooling and shared transportation.
+
+It connects people travelling to the same destination or along
+similar routes.
+
+Users can register their starting location, destination and
+travel date to find suitable travel partners.
+
+Benefits:
+1. Reduces fuel consumption.
+2. Reduces air pollution.
+3. Reduces traffic congestion.
+4. Saves transportation expenses.
+5. Encourages eco-friendly transportation.
+
+Our goal is to make daily travel more affordable, convenient
+and environmentally friendly.

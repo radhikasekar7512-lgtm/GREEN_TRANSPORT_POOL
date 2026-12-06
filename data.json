@@ -1,0 +1,12 @@
+{
+    "project": "Green Transport Pool",
+    "team": 3,
+    "department": "Computer Science and Engineering",
+    "objective": "Promote eco-friendly transportation",
+    "features": [
+        "Carpooling",
+        "Fuel saving",
+        "Pollution reduction",
+        "Traffic reduction"
+    ]
+}

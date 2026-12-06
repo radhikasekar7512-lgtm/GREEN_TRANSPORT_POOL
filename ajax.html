@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AJAX Programs - Green Transport Pool</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+<header>
+    <h1>🌱 Green Transport Pool</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <a href="register.html">Register</a>
+        <a href="ajax.html">AJAX</a>
+    </nav>
+</header>
+
+<section class="about">
+
+    <h2>AJAX Demonstration</h2>
+    <p>Demonstration of four AJAX and JSON methods.</p>
+
+    <hr>
+
+    <h3>1. AJAX without jQuery</h3>
+    <button onclick="loadText()">Load Text</button>
+    <div id="text1"></div>
+
+    <hr>
+
+    <h3>2. AJAX with jQuery</h3>
+    <button onclick="loadJQueryText()">Load Text Using jQuery</button>
+    <div id="text2"></div>
+
+    <hr>
+
+    <h3>3. getJSON() Method</h3>
+    <button onclick="loadJSON()">Load JSON</button>
+    <div id="json1"></div>
+
+    <hr>
+
+    <h3>4. parseJSON() Method</h3>
+    <button onclick="parseJSONData()">Parse JSON</button>
+    <div id="json2"></div>
+
+</section>
+
+<footer>
+    <p>© 2026 Green Transport Pool | Team 3</p>
+</footer>
+
+<script>
+    // 1. AJAX without jQuery
+    function loadText() {
+        var xhttp = new XMLHttpRequest();
+
+        xhttp.onreadystatechange = function () {
+            if (this.readyState === 4 && this.status === 200) {
+                document.getElementById("text1").innerText = this.responseText;
+            }
+        };
+
+        xhttp.open("GET", "data.txt", true);
+        xhttp.send();
+    }
+
+    // 2. AJAX with jQuery
+    function loadJQueryText() {
+        $.ajax({
+            url: "data.txt",
+            method: "GET",
+            success: function (data) {
+                $("#text2").text(data);
+            },
+            error: function () {
+                $("#text2").text("Unable to load text file.");
+            }
+        });
+    }
+
+    // 3. getJSON() method
+    function loadJSON() {
+        $.getJSON("data.json", function (data) {
+            var output = "<table border='1' cellpadding='8'>";
+
+            output += "<tr><th>Property</th><th>Value</th></tr>";
+            output += "<tr><td>Project</td><td>" + data.project + "</td></tr>";
+            output += "<tr><td>Team</td><td>" + data.team + "</td></tr>";
+            output += "<tr><td>Department</td><td>" + data.department + "</td></tr>";
+            output += "<tr><td>Objective</td><td>" + data.objective + "</td></tr>";
+            output += "</table>";
+
+            $("#json1").html(output);
+        }).fail(function () {
+            $("#json1").text("Unable to load JSON file.");
+        });
+    }
+
+    // 4. parseJSON() method
+    function parseJSONData() {
+        var jsonString = '{"project":"Green Transport Pool","team":3,"transport":"Carpooling"}';
+
+        var data = $.parseJSON(jsonString);
+
+        var output = "<ul>";
+        output += "<li>Project: " + data.project + "</li>";
+        output += "<li>Team: " + data.team + "</li>";
+        output += "<li>Transport: " + data.transport + "</li>";
+        output += "</ul>";
+
+        $("#json2").html(output);
+    }
+</script>
+
+</body>
+</html>
