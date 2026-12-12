@@ -239,3 +239,177 @@ form button {
 form button:hover {
     background: #176b3a;
 }
+
+/* ===== RESUME PAGE DESIGN ONLY ===== */
+
+body:has(.resume-content) {
+    background: #ffffff;
+    color: #222222;
+    font-family: Arial, sans-serif;
+}
+
+.resume-header {
+    display: block;
+    text-align: center;
+    background-color: #333333;
+    color: #ffffff;
+    padding: 18px 10px;
+    box-shadow: none;
+}
+
+.resume-header h1 {
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.resume-header p {
+    color: #eeeeee;
+    margin-bottom: 12px;
+}
+
+.resume-header nav a {
+    color: #ffffff;
+    margin: 0 10px;
+}
+
+.resume-header nav a:hover {
+    color: #cccccc;
+}
+
+.resume-content {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px 35px;
+    text-align: left;
+    background-color: #ffffff;
+}
+
+.resume-content h2 {
+    color: #222222;
+    font-size: 25px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 8px;
+}
+
+.resume-content h3 {
+    color: #222222;
+    font-size: 17px;
+    margin: 18px 0 8px;
+}
+
+.resume-content p,
+.resume-content li {
+    color: #333333;
+    font-size: 14px;
+}
+
+.resume-content ul {
+    padding-left: 25px;
+    margin-bottom: 12px;
+}
+
+.resume-content hr {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #cccccc;
+}
+
+body:has(.resume-content) footer {
+    background-color: #333333;
+}
+
+@media (max-width: 600px) {
+    .resume-content {
+        padding: 20px;
+        margin: 15px auto;
+    }
+}
+
+/* ===== BIO-DATA PAGE ONLY ===== */
+
+body:has(.biodata-content) {
+    background: #ffffff;
+    color: #222222;
+    font-family: Arial, sans-serif;
+}
+
+.biodata-header {
+    display: block;
+    text-align: center;
+    background: #333333;
+    color: #ffffff;
+    padding: 18px 10px;
+    box-shadow: none;
+}
+
+.biodata-header h1 {
+    color: #ffffff;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.biodata-header p {
+    color: #eeeeee;
+    margin-bottom: 12px;
+}
+
+.biodata-header nav a {
+    color: #ffffff;
+    margin: 0 10px;
+}
+
+.biodata-header nav a:hover {
+    color: #cccccc;
+}
+
+.biodata-content {
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px 35px;
+    text-align: left;
+    background: #ffffff;
+}
+
+.biodata-content h2 {
+    color: #222222;
+    font-size: 25px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 8px;
+}
+
+.biodata-content h3 {
+    color: #222222;
+    font-size: 17px;
+    margin: 18px 0 8px;
+}
+
+.biodata-content p,
+.biodata-content li {
+    color: #333333;
+    font-size: 14px;
+}
+
+.biodata-content ul {
+    padding-left: 25px;
+    margin-bottom: 12px;
+}
+
+.biodata-content hr {
+    margin: 20px 0;
+    border: 0;
+    border-top: 1px solid #cccccc;
+}
+
+body:has(.biodata-content) footer {
+    background: #333333;
+}
+
+@media (max-width: 600px) {
+    .biodata-content {
+        padding: 20px;
+        margin: 15px auto;
+    }
+}
